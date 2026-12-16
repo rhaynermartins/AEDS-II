@@ -2,7 +2,7 @@ public class Atividades {
 
     public static void main(String[] args) {
         System.out.println("Exercicio de estudo gerado em: 2026-12-16 18:07:39");
-        System.out.println("Numero base: 25329");
+        System.out.println("Numero base: 10415");
 
         int[] valores = {5, 3, 8, 1, 2};
 
