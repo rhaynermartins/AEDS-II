@@ -1,8 +1,8 @@
 public class Atividades {
 
     public static void main(String[] args) {
-        System.out.println("Exercicio de estudo gerado em: 2026-12-16 18:07:40");
-        System.out.println("Numero base: 22103");
+        System.out.println("Exercicio de estudo gerado em: 2026-12-18 18:59:46");
+        System.out.println("Numero base: 28054");
 
         int[] valores = {5, 3, 8, 1, 2};
 
